@@ -24,7 +24,11 @@ The app is served under `/turbo-manager/` because GitHub Pages hosts it from a p
 
 ## Deploy
 
-Push to `main`. The workflow in `.github/workflows/deploy.yml` builds and publishes `dist` to GitHub Pages.
+```sh
+npm run deploy
+```
+
+The script builds and force-pushes `dist` to the `gh-pages` branch, which Pages serves. GitHub Actions is not used: the account is locked for Actions because of a billing issue, so a workflow run fails before it starts.
 
 ## Layout
 
